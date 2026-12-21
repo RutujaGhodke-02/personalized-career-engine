@@ -31,7 +31,9 @@ Main Application Interface
 <img width="897" height="776" alt="image" src="https://github.com/user-attachments/assets/39f51024-778f-4372-b143-546bbaa5c543" />
 
 Example of a Generated Analysis
+
 <img width="708" height="784" alt="image" src="https://github.com/user-attachments/assets/6f09dad5-b190-418a-8791-10e172165fa3" />
+
 
 ## 🔮 Future Scope
 This hackathon prototype serves as a strong foundation for a more comprehensive platform. Future enhancements could include:

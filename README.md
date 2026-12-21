@@ -1,4 +1,4 @@
-<img width="897" height="776" alt="image" src="https://github.com/user-attachments/assets/155cb8ee-b8b0-4dd5-94c0-0cc0267c4d3f" />🧭 Career Compass AI
+🧭 Career Compass AI
 An AI-powered advisor that transforms career uncertainty into an actionable plan, using generative AI to instantly bridge the gap between your current skills and your dream job.
 
 This project was created by Team AI Squad for the Gen AI Exchange Hackathon.
@@ -26,7 +26,11 @@ In the first text box, describe your "Current Skills & Experience".
 In the second input field, enter your "Desired Career Goal".
 Click the "Analyze My Career Path" button.
 Scroll down to view your personalized Skill Gap Analysis and Learning Roadmap.
-
+## 📸 Screenshots
+Main Application Interface
+image
+Example of a Generated Analysis
+image
 ## 🔮 Future Scope
 This hackathon prototype serves as a strong foundation for a more comprehensive platform. Future enhancements could include:
 
